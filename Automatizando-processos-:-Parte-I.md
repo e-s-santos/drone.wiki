@@ -8,3 +8,4 @@ Inicie a instalação do sistema operacional Ubuntu 20.01 no disco SD para o ras
 
 ## ANSIBLE
 
+`apt-get install ansible`
