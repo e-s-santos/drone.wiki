@@ -6,3 +6,5 @@ Nessa pagina documentaremos o processo de instalação dos componentes eletrôni
 Inicie a instalação do sistema operacional Ubuntu 20.01 no disco SD para o raspberry, posteriormente iremos colocar no cron um script para comunicação com o GITHUB de forma constante, fazendo um git pull. 
 
 
+## ANSIBLE
+
